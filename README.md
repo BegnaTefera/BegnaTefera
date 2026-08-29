@@ -1,4 +1,4 @@
-# Hi, I'm Begna Tefera 👋
+# Hi, I'm Begna Tefera
 
 Computer Science student and full-stack developer based in Addis Ababa, Ethiopia. I build practical, end-to-end systems web apps, mobile apps, and backend services and I'm currently **open to remote junior/entry-level developer roles**.
 
