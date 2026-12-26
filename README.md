@@ -1,12 +1,11 @@
-<h1 align="center">Hi, I'm Begna Tefera</h1>
-<h3 align="center">Computer Science Student | Full-Stack Developer | Addis Ababa, Ethiopia</h3>
+<h1 align="left">Hi, I'm Begna Tefera</h1>
+<h3 align="left">Computer Science Student | Full-Stack Developer | Addis Ababa, Ethiopia</h3>
 
-<p align="center">
-  I build practical, end-to-end systems across web, mobile, and backend. Currently open to remote junior/entry-level developer roles.
+<p align="left">
+  I build practical, end-to-end systems across web, mobile, and backend. 
 </p>
 
-- 🔭 Featured project: **[Memento](https://memento-sigma-ten.vercel.app)** — a disposable-camera event app where guests capture photos in the browser, hosts control the reveal, and the final album auto-posts to Telegram. ([Repo](https://github.com/BegnaTefera/memento))
-- 🌱 Currently learning and building with **Next.js, FastAPI, and real-time systems**
+- 🌱 Currently learning and building with **FastAPI, Rust and real-time systems**
 - 👨‍💻 All of my projects are available at [github.com/BegnaTefera](https://github.com/BegnaTefera)
 - 💬 Ask me about **React, Next.js, Node.js, REST APIs, and full-stack web apps**
 - 📫 How to reach me: **begnatefera5@gmail.com**
@@ -39,6 +38,3 @@
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>
   <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
 </p>
-
----
-<p align="center"><i>CS student (expected graduation 2027) — building real systems and looking to contribute to a remote team.</i></p>
